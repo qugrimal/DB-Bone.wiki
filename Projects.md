@@ -14,7 +14,7 @@ Université Claude Bernard Lyon 1, INSERM U1206, CNRS UMR 5220, INSA Lyon, CREAT
 
 Université Grenoble Alpes, CNRS, Laboratoire Interdisciplinaire de Physique, F-38000 Grenoble, France
 
-# *-TACOSOUND Targeting cortical bone quality by ultrasound biomarkers – relations to porosity, stiffness and strength
+# 2-TACOSOUND Targeting cortical bone quality by ultrasound biomarkers – relations to porosity, stiffness and strength
 
 DFG & Agency National Research ANR-14-CE35-0030-01 TaCo-Sound (2014-18)
 
