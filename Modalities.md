@@ -2,6 +2,7 @@ This page compiles the modalities defined in DB-Bone
 
 The number is the access number to the modality in SQL queries. The first text field is the name of the modality. The next text field contains all the data/measurement type associated to the modality. 
 
+* 1,'nanoCT'
 * 2-'muCT', 'BMD,TV,PoV,PoS,PoPf,SMI,PoD,PoDmSD,PoN,PoSp,PoSpSD,Conn,PoSVratio,PoSD,TS,Por'
 * 3-'pQCT', 'vBMD,Ct.Th,,'
 * 4-'RUS','RUS:rho,RUS:C11,RUS:C22,RUS:C33,RUS:C12,RUS:C13,RUS:C23,RUS:C44,RUS:C55,RUS:C66'
@@ -24,7 +25,6 @@ Following modalities with ?? are not yet properly defined.
 * 25-'SOS5MHz', 'densitty,V1,V2,V3,V23,V13,V12,'
 * 26-, 'SOS225MHz', 'density,V1,V2,V3,V23,V13,V12'
 * ???9-'TissueStrength', 'TissueStre', 'C11,C12,C22,C33'),
-* ?? 1,'nanoCT', 'C11,C12,C22,C33'),
 * ?? à supprimer 24-'FEYield', 'FEYield', ''),
 * ??13-'SAXS', 'C11,C12,C22,C33'
 * ??14-'DRX',  'C11,C12,C22,C33'),
