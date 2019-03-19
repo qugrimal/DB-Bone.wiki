@@ -40,6 +40,8 @@ LCN_TV_BV	Lacuno-canalicular network volume fraction	%
 
 Ca_V	Canaliculi volume	mm3
 
+Ca_D Canaliculi diameter (microns)
+
 Cell_V	Voronoi Cell volume	mm3
 
 Lc_V_Cell_V	Lacunae volume in voronoi Cell	mm3
