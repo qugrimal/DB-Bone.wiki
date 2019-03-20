@@ -10,6 +10,7 @@ The number is the access number to the modality in SQL queries. The first text f
 * 6-'toughness' 'M6:Kel_stat,M6:Kel_dyn,M6:Kjc_stat,M6:Kjc_dyn,M6:Jpl_stat,M6:Jpl_dyn,M6:Jprocess_stat,M6:Jprocess_dyn,M6:Jpropagation_stat,M6:Jpropagation_dyn'
 * 7-'CijTOF' 'M7:C11,M7:C22,M7:C33,M7:C44,M7:C55,M7:C66,M7:rho'
 * 8-'SAM', 'Z,Por,Z_1,Z_2,Z_3,Z_4,Z_5,Z_6,Ct.Po_1,Ct.Po_2,Ct.Po_3,Ct.Po_4,Ct.Po_5,Ct.Po_6'
+* 9-'TissueStrength' , 'YieldStrength, MaxStrength'
 * 10-'MacroFEStrength', 'STANCE_Fu,STANCE_S,SIDE_Fu,SIDE_S,NOTES'
 * 11-'MacroStrength', 'STANCE_Fu,STANCE_S,SIDE_Fu,SIDE_S'
 * 12-'Biochemistry', 'HLNL,DHLNL,PYD,DPD,PEN,coll'
