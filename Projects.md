@@ -16,7 +16,7 @@ Université Grenoble Alpes, CNRS, Laboratoire Interdisciplinaire de Physique, F-
 
 # 2-TACOSOUND Targeting cortical bone quality by ultrasound biomarkers – relations to porosity, stiffness and strength
 
-DFG & Agency National Research ANR-14-CE35-0030-01 TaCo-Sound (2014-18)
+DFG RA1380/9-1, GL289/8-1 & Agency National Research ANR-14-CE35-0030-01 TaCo-Sound (2014-18)
 
 Berlin-Brandenburg School for Regenerative Therapies, Charité Universitätsmedizin Berlin, Augustenburger Platz 1, D-13353 Berlin, Germany
 
